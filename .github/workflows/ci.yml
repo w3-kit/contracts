@@ -101,7 +101,7 @@ jobs:
 
       - name: Install Surfpool
         working-directory: ${{ github.workspace }}
-        run: cargo install --git https://github.com/txtx/surfpool --locked
+        run: cargo install --git https://github.com/txtx/surfpool --locked surfpool-cli
 
       - name: Install test-utils dependencies
         working-directory: solana/test-utils
